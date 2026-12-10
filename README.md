@@ -11,12 +11,12 @@ Software engineer in London
 
 <br>
 
-<sub>Now</sub>&nbsp;
-<a href="https://doubleword.ai"><img src="assets/logos/doubleword.png" height="36" align="middle" alt="Doubleword" /></a>&nbsp;&nbsp;
+<sub>Currently at</sub>&nbsp;
+<a href="https://doubleword.ai"><img src="assets/logos/doubleword.png" height="36" align="middle" alt="Doubleword" /></a>
 <a href="https://fluxsearch.io"><img src="assets/logos/flux.png" height="36" align="middle" alt="Flux Search" /></a>
-
-<sub>Before</sub>&nbsp;
-<a href="https://www.chiphub.com"><img src="assets/logos/chiphub.png" height="36" align="middle" alt="ChipHub" /></a>&nbsp;&nbsp;
+&nbsp;·&nbsp;
+<sub>Previously</sub>&nbsp;
+<a href="https://www.chiphub.com"><img src="assets/logos/chiphub.png" height="36" align="middle" alt="ChipHub" /></a>
 <a href="https://evvolve.io"><img src="assets/logos/evvolve.png" height="36" align="middle" alt="Evvolve & Partners" /></a>
 
 </div>
