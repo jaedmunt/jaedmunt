@@ -55,23 +55,53 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=neovim,git,github,figma" height="36" align="middle" alt="Neovim, Git, GitHub, Figma" /></td></tr>
 </table>
 
+## Integrations
+
+Integration guides, examples and runbooks for the [Doubleword inference API](https://docs.doubleword.ai/inference-api/integrations), including worked use cases in [use-cases](https://github.com/doublewordai/use-cases) for evaluation with Arize, agent migration and RL data curation.
+
+<p>
+<a href="https://docs.doubleword.ai/inference-api/integrations/agno"><img src="assets/integrations/agno.png" height="36" align="middle" alt="Agno" title="Agno" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/crewai"><img src="assets/integrations/crewai.png" height="36" align="middle" alt="CrewAI" title="CrewAI" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/mastra"><img src="assets/integrations/mastra.png" height="36" align="middle" alt="Mastra" title="Mastra" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/google-adk"><img src="assets/integrations/google-adk.png" height="36" align="middle" alt="Google ADK" title="Google ADK" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/microsoft-agent-framework"><img src="assets/integrations/microsoft-agent-framework.png" height="36" align="middle" alt="Microsoft Agent Framework" title="Microsoft Agent Framework" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/openai-agents"><img src="assets/integrations/openai-agents.png" height="36" align="middle" alt="OpenAI Agents SDK" title="OpenAI Agents SDK" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/pydantic-ai"><img src="assets/integrations/pydantic-ai.png" height="36" align="middle" alt="PydanticAI" title="PydanticAI" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/smolagents"><img src="assets/integrations/smolagents.png" height="36" align="middle" alt="smolagents" title="smolagents" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/atomic-agents"><img src="assets/integrations/atomic-agents.png" height="36" align="middle" alt="atomic-agents" title="atomic-agents" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/langchain"><img src="assets/integrations/langchain.png" height="36" align="middle" alt="LangChain, LangGraph and LangSmith" title="LangChain, LangGraph and LangSmith" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/llamaindex"><img src="assets/integrations/llamaindex.png" height="36" align="middle" alt="LlamaIndex" title="LlamaIndex" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/vercel-ai"><img src="assets/integrations/vercel-ai.png" height="36" align="middle" alt="Vercel AI SDK" title="Vercel AI SDK" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/rig"><img src="assets/integrations/rig.png" height="36" align="middle" alt="Rig" title="Rig" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/hermes"><img src="assets/integrations/hermes.png" height="36" align="middle" alt="Hermes Agent" title="Hermes Agent" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/pi"><img src="assets/integrations/pi.png" height="36" align="middle" alt="Pi" title="Pi" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/opencode"><img src="assets/integrations/opencode.png" height="36" align="middle" alt="OpenCode" title="OpenCode" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/openclaw"><img src="assets/integrations/openclaw.png" height="36" align="middle" alt="OpenClaw" title="OpenClaw" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/factory-droid"><img src="assets/integrations/factory-droid.png" height="36" align="middle" alt="Factory" title="Factory" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/warp"><img src="assets/integrations/warp.png" height="36" align="middle" alt="Warp" title="Warp" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/superqode"><img src="assets/integrations/superqode.png" height="36" align="middle" alt="SuperQode" title="SuperQode" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/agent-relay"><img src="assets/integrations/agent-relay.png" height="36" align="middle" alt="Agent Relay" title="Agent Relay" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/strix"><img src="assets/integrations/strix.png" height="36" align="middle" alt="Strix" title="Strix" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/daytona"><img src="assets/integrations/daytona.png" height="36" align="middle" alt="Daytona" title="Daytona" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/mem0"><img src="assets/integrations/mem0.png" height="36" align="middle" alt="mem0" title="mem0" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/supermemory"><img src="assets/integrations/supermemory.png" height="36" align="middle" alt="Supermemory" title="Supermemory" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/qdrant"><img src="assets/integrations/qdrant.png" height="36" align="middle" alt="Qdrant" title="Qdrant" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/betterdb"><img src="assets/integrations/betterdb.png" height="36" align="middle" alt="BetterDB" title="BetterDB" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/arize-ax"><img src="assets/integrations/arize-ax.png" height="36" align="middle" alt="Arize AX and Phoenix" title="Arize AX and Phoenix" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/langwatch"><img src="assets/integrations/langwatch.png" height="36" align="middle" alt="LangWatch" title="LangWatch" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/experiential"><img src="assets/integrations/experiential.png" height="36" align="middle" alt="Experiential" title="Experiential" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/harborrl"><img src="assets/integrations/harborrl.png" height="36" align="middle" alt="HarborRL" title="HarborRL" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/home-assistant"><img src="assets/integrations/home-assistant.png" height="36" align="middle" alt="Home Assistant" title="Home Assistant" /></a>
+<a href="https://docs.doubleword.ai/inference-api/integrations/paperless"><img src="assets/integrations/paperless.png" height="36" align="middle" alt="Paperless-ngx" title="Paperless-ngx" /></a>
+<a href="https://github.com/doublewordai/control-layer-public"><img src="assets/oss/control-layer.png" height="36" align="middle" alt="Doubleword Control Layer" title="Doubleword Control Layer" /></a>
+<a href="https://github.com/doublewordai/doubleword-skill"><img src="assets/oss/claude-code.png" height="36" align="middle" alt="Claude Code integration" title="Claude Code integration" /></a>
+</p>
+
 ## Open source
 
 <sub>Contributions</sub>&nbsp;
-<a href="https://github.com/0xPlaygrounds/rig"><img src="assets/oss/rig.png" height="36" align="middle" alt="Rig" title="Rig" /></a>
-<a href="https://github.com/NousResearch/hermes-agent"><img src="assets/oss/hermes-agent.png" height="36" align="middle" alt="Hermes Agent" title="Hermes Agent" /></a>
 <a href="https://github.com/anomalyco/models.dev"><img src="assets/oss/models-dev.png" height="36" align="middle" alt="models.dev" title="models.dev" /></a>
 <a href="https://github.com/Arize-ai/openinference"><img src="assets/oss/openinference.png" height="36" align="middle" alt="OpenInference" title="OpenInference" /></a>
-<a href="https://github.com/experientiallabs/experiential"><img src="assets/oss/experiential.png" height="36" align="middle" alt="Experiential" title="Experiential" /></a>
-<a href="https://github.com/earendil-works/pi"><img src="assets/oss/pi.png" height="36" align="middle" alt="pi" title="pi" /></a>
-
-<sub>Built at Doubleword</sub>&nbsp;
-<a href="https://github.com/doublewordai/control-layer-public"><img src="assets/oss/control-layer.png" height="36" align="middle" alt="Doubleword Control Layer" title="Doubleword Control Layer" /></a>
-<a href="https://github.com/doublewordai/langchain-doubleword"><img src="assets/oss/langchain.png" height="36" align="middle" alt="LangChain integration" title="LangChain integration" /></a>
-<a href="https://github.com/doublewordai/llamaindex-doubleword"><img src="assets/oss/llamaindex.png" height="36" align="middle" alt="LlamaIndex integration" title="LlamaIndex integration" /></a>
-<a href="https://github.com/doublewordai/vercel-doubleword"><img src="assets/oss/vercel-ai-sdk.png" height="36" align="middle" alt="Vercel AI SDK integration" title="Vercel AI SDK integration" /></a>
-<a href="https://github.com/doublewordai/doubleword-skill"><img src="assets/oss/claude-code.png" height="36" align="middle" alt="Claude Code integration" title="Claude Code integration" /></a>
-<a href="https://github.com/jaedmunt?tab=repositories">…</a>
 
 ## Projects
 
