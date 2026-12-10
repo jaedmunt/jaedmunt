@@ -87,6 +87,12 @@ Integration guides, examples and runbooks for the [Doubleword inference API](htt
 <a href="https://github.com/anomalyco/models.dev"><img src="assets/oss/models-dev.png" height="36" align="middle" alt="models.dev" title="models.dev" /></a>
 <a href="https://github.com/Arize-ai/openinference"><img src="assets/oss/openinference.png" height="36" align="middle" alt="OpenInference" title="OpenInference" /></a>
 
+<sub>In review</sub>&nbsp;
+<a href="https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Ajaedmunt"><img src="assets/oss/litellm.png" height="36" align="middle" alt="LiteLLM" title="LiteLLM" /></a>
+<a href="https://github.com/dmlc/xgboost/pull/12964"><img src="assets/oss/xgboost.png" height="36" align="middle" alt="XGBoost" title="XGBoost" /></a>
+<a href="https://github.com/charmbracelet/catwalk/pulls?q=is%3Apr+author%3Ajaedmunt"><img src="assets/oss/catwalk.png" height="36" align="middle" alt="Catwalk" title="Catwalk" /></a>
+<a href="https://github.com/usestrix/strix/pulls?q=is%3Apr+author%3Ajaedmunt"><img src="assets/oss/strix.png" height="36" align="middle" alt="Strix" title="Strix" /></a>
+
 ## Projects
 
 - [Big node, little node](https://github.com/jaedmunt/big-node-little-node) - Distributed ML inference across a desktop RTX 3060 and a Raspberry Pi 4B, connected with Ray.
