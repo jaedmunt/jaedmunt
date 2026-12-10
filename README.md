@@ -35,7 +35,7 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 
 ## What I work on
 
-- Integrations for gateways and agent tools, including [OpenRouter](https://openrouter.ai/provider/doubleword), OpenCode and Hermes
+- Integrations for gateways and agent tools, including [OpenRouter](https://openrouter.ai/provider/doubleword), OpenCode, Hermes and LangWatch
 - Forward-deployed engineering on trillion-token inference workloads
 - Heterogeneous inference and search systems
 - Retrieval and ranking, including building an IVF vector search engine in Rust with hybrid keyword scoring
@@ -100,6 +100,8 @@ Integration guides, examples and runbooks for the [Doubleword inference API](htt
 ## Open source
 
 <sub>Contributions</sub>&nbsp;
+<a href="https://github.com/NousResearch/hermes-agent"><img src="assets/oss/hermes-agent.png" height="36" align="middle" alt="Hermes Agent" title="Hermes Agent" /></a>
+<a href="https://github.com/experientiallabs/experiential"><img src="assets/oss/experiential.png" height="36" align="middle" alt="Experiential" title="Experiential" /></a>
 <a href="https://github.com/anomalyco/models.dev"><img src="assets/oss/models-dev.png" height="36" align="middle" alt="models.dev" title="models.dev" /></a>
 <a href="https://github.com/Arize-ai/openinference"><img src="assets/oss/openinference.png" height="36" align="middle" alt="OpenInference" title="OpenInference" /></a>
 
