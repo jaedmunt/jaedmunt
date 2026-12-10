@@ -11,6 +11,10 @@ Software engineer in London
 
 <br>
 
+<p align="center">
+  <a href="https://fluxsearch.io"><img src="assets/flux-banner.png" width="560" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
+</p>
+
 <sub>Currently at</sub>&nbsp;
 <a href="https://doubleword.ai"><img src="assets/logos/doubleword.png" height="36" align="middle" alt="Doubleword" /></a>
 <a href="https://fluxsearch.io"><img src="assets/logos/flux.png" height="36" align="middle" alt="Flux Search" /></a>
@@ -21,9 +25,6 @@ Software engineer in London
 
 <br>
 
-<p align="center">
-  <a href="https://fluxsearch.io"><img src="assets/flux-banner.png" width="560" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
-</p>
 
 </div>
 
@@ -57,7 +58,21 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 
 ## Open source
 
-Contributions to [Rig](https://github.com/0xPlaygrounds/rig), [Hermes Agent](https://github.com/NousResearch/hermes-agent), [models.dev](https://github.com/anomalyco/models.dev), [OpenInference](https://github.com/Arize-ai/openinference), [Experiential](https://github.com/experientiallabs/experiential) and [pi](https://github.com/earendil-works/pi). At Doubleword, the [Control Layer](https://github.com/doublewordai/control-layer-public) and integrations for [LangChain](https://github.com/doublewordai/langchain-doubleword), [LlamaIndex](https://github.com/doublewordai/llamaindex-doubleword), the [Vercel AI SDK](https://github.com/doublewordai/vercel-doubleword) and [Claude Code](https://github.com/doublewordai/doubleword-skill).
+<sub>Contributions</sub>&nbsp;
+<a href="https://github.com/0xPlaygrounds/rig"><img src="assets/oss/rig.png" height="32" align="middle" alt="Rig" title="Rig" /></a>
+<a href="https://github.com/NousResearch/hermes-agent"><img src="assets/oss/hermes-agent.png" height="32" align="middle" alt="Hermes Agent" title="Hermes Agent" /></a>
+<a href="https://github.com/anomalyco/models.dev"><img src="assets/oss/models-dev.png" height="32" align="middle" alt="models.dev" title="models.dev" /></a>
+<a href="https://github.com/Arize-ai/openinference"><img src="assets/oss/openinference.png" height="32" align="middle" alt="OpenInference" title="OpenInference" /></a>
+<a href="https://github.com/experientiallabs/experiential"><img src="assets/oss/experiential.png" height="32" align="middle" alt="Experiential" title="Experiential" /></a>
+<a href="https://github.com/earendil-works/pi"><img src="assets/oss/pi.png" height="32" align="middle" alt="pi" title="pi" /></a>
+
+<sub>Built at Doubleword</sub>&nbsp;
+<a href="https://github.com/doublewordai/control-layer-public"><img src="assets/oss/control-layer.png" height="32" align="middle" alt="Doubleword Control Layer" title="Doubleword Control Layer" /></a>
+<a href="https://github.com/doublewordai/langchain-doubleword"><img src="assets/oss/langchain.png" height="32" align="middle" alt="LangChain integration" title="LangChain integration" /></a>
+<a href="https://github.com/doublewordai/llamaindex-doubleword"><img src="assets/oss/llamaindex.png" height="32" align="middle" alt="LlamaIndex integration" title="LlamaIndex integration" /></a>
+<a href="https://github.com/doublewordai/vercel-doubleword"><img src="assets/oss/vercel-ai-sdk.png" height="32" align="middle" alt="Vercel AI SDK integration" title="Vercel AI SDK integration" /></a>
+<a href="https://github.com/doublewordai/doubleword-skill"><img src="assets/oss/claude-code.png" height="32" align="middle" alt="Claude Code integration" title="Claude Code integration" /></a>
+<a href="https://github.com/jaedmunt?tab=repositories">…</a>
 
 ## Projects
 
