@@ -11,10 +11,6 @@ Software engineer in London
 
 <br>
 
-<p align="center">
-  <a href="https://fluxsearch.io"><img src="assets/flux-banner.png" width="560" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
-</p>
-
 <sub>Currently at</sub>&nbsp;
 <a href="https://doubleword.ai"><img src="assets/logos/doubleword.png" height="36" align="middle" alt="Doubleword" /></a>
 <a href="https://fluxsearch.io"><img src="assets/logos/flux.png" height="36" align="middle" alt="Flux Search" /></a>
@@ -22,6 +18,12 @@ Software engineer in London
 <sub>Previously</sub>&nbsp;
 <a href="https://www.chiphub.com"><img src="assets/logos/chiphub.png" height="36" align="middle" alt="ChipHub" /></a>
 <a href="https://evvolve.io"><img src="assets/logos/evvolve.png" height="36" align="middle" alt="Evvolve & Partners" /></a>
+
+<br>
+
+<p align="center">
+  <a href="https://fluxsearch.io"><img src="assets/flux-banner.png" width="560" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
+</p>
 
 </div>
 
