@@ -61,7 +61,6 @@ Integration guides, examples and runbooks for the [Doubleword inference API](htt
 
 <p>
 <a href="https://docs.doubleword.ai/inference-api/integrations/langchain"><img src="assets/integrations/langchain.png" height="36" align="middle" alt="LangChain" title="LangChain" /></a>
-<a href="https://docs.doubleword.ai/inference-api/integrations/llamaindex"><img src="assets/integrations/llamaindex.png" height="36" align="middle" alt="LlamaIndex" title="LlamaIndex" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/vercel-ai"><img src="assets/integrations/vercel-ai.png" height="36" align="middle" alt="Vercel AI SDK" title="Vercel AI SDK" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/pydantic-ai"><img src="assets/integrations/pydantic-ai.png" height="36" align="middle" alt="PydanticAI" title="PydanticAI" /></a>
 <a href="https://openrouter.ai/provider/doubleword"><img src="assets/oss/openrouter.png" height="36" align="middle" alt="OpenRouter" title="OpenRouter" /></a>
