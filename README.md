@@ -67,7 +67,6 @@ Integration guides, examples and runbooks for the [Doubleword inference API](htt
 <a href="https://openrouter.ai/provider/doubleword"><img src="assets/oss/openrouter.png" height="36" align="middle" alt="OpenRouter" title="OpenRouter" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/opencode"><img src="assets/integrations/opencode.png" height="36" align="middle" alt="OpenCode" title="OpenCode" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/hermes"><img src="assets/integrations/hermes.png" height="36" align="middle" alt="Hermes Agent" title="Hermes Agent" /></a>
-<a href="https://docs.doubleword.ai/inference-api/integrations/pi"><img src="assets/integrations/pi.png" height="36" align="middle" alt="Pi" title="Pi" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/factory-droid"><img src="assets/integrations/factory-droid.png" height="36" align="middle" alt="Factory" title="Factory" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/warp"><img src="assets/integrations/warp.png" height="36" align="middle" alt="Warp" title="Warp" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/superqode"><img src="assets/integrations/superqode.png" height="36" align="middle" alt="SuperQode" title="SuperQode" /></a>
@@ -80,8 +79,6 @@ Integration guides, examples and runbooks for the [Doubleword inference API](htt
 <a href="https://docs.doubleword.ai/inference-api/integrations/experiential"><img src="assets/integrations/experiential.png" height="36" align="middle" alt="Experiential" title="Experiential" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/home-assistant"><img src="assets/integrations/home-assistant.png" height="36" align="middle" alt="Home Assistant" title="Home Assistant" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/paperless"><img src="assets/integrations/paperless.png" height="36" align="middle" alt="Paperless-ngx" title="Paperless-ngx" /></a>
-<a href="https://github.com/doublewordai/control-layer-public"><img src="assets/oss/control-layer.png" height="36" align="middle" alt="Doubleword Control Layer" title="Doubleword Control Layer" /></a>
-<a href="https://github.com/doublewordai/doubleword-skill"><img src="assets/oss/claude-code.png" height="36" align="middle" alt="Claude Code integration" title="Claude Code integration" /></a>
 </p>
 
 ## Open source
