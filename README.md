@@ -12,14 +12,12 @@ Software engineer in London
 <br>
 
 <sub>Now</sub>&nbsp;
-<a href="https://doubleword.ai"><img src="https://github.com/doublewordai.png?size=64" height="28" align="middle" alt="Doubleword" /></a>&nbsp;Doubleword
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://fluxsearch.io"><img src="https://github.com/Flux-Search.png?size=64" height="28" align="middle" alt="Flux Search" /></a>&nbsp;Flux Search
+<a href="https://doubleword.ai"><img src="assets/logos/doubleword.png" height="36" align="middle" alt="Doubleword" /></a>&nbsp;&nbsp;
+<a href="https://fluxsearch.io"><img src="assets/logos/flux.png" height="36" align="middle" alt="Flux Search" /></a>
 
 <sub>Before</sub>&nbsp;
-<a href="https://www.chiphub.com"><img src="https://www.chiphub.com/assets/chiphub-favicon.png" height="28" align="middle" alt="ChipHub" /></a>&nbsp;ChipHub
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://evvolve.io"><img src="assets/evvolve.svg" height="20" align="middle" alt="Evvolve & Partners" /></a>
+<a href="https://www.chiphub.com"><img src="assets/logos/chiphub.png" height="36" align="middle" alt="ChipHub" /></a>&nbsp;&nbsp;
+<a href="https://evvolve.io"><img src="assets/logos/evvolve.png" height="36" align="middle" alt="Evvolve & Partners" /></a>
 
 </div>
 
