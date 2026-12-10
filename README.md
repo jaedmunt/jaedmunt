@@ -89,6 +89,7 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 <a href="https://github.com/dmlc/xgboost"><img src="assets/oss/xgboost.png" height="36" align="middle" alt="XGBoost" title="XGBoost" /></a>
 <a href="https://github.com/charmbracelet/catwalk"><img src="assets/oss/catwalk.png" height="36" align="middle" alt="Catwalk" title="Catwalk" /></a>
 <a href="https://github.com/usestrix/strix"><img src="assets/oss/strix.png" height="36" align="middle" alt="Strix" title="Strix" /></a>
+<a href="https://github.com/nanobrowser/nanobrowser"><img src="assets/oss/nanobrowser.png" height="36" align="middle" alt="Nanobrowser" title="Nanobrowser" /></a>
 
 ## Projects
 
