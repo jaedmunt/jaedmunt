@@ -57,7 +57,7 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 
 ## Integrations
 
-Guides, examples and runbooks for the [Doubleword inference API](https://docs.doubleword.ai/inference-api/integrations).
+[Guides, examples and runbooks](https://docs.doubleword.ai/inference-api/integrations)
 
 <p>
 <a href="https://docs.doubleword.ai/inference-api/integrations/langchain"><img src="assets/integrations/langchain.png" height="36" align="middle" alt="LangChain" title="LangChain" /></a>
