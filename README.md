@@ -57,7 +57,7 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 
 ## Integrations
 
-Integration guides, examples and runbooks for the [Doubleword inference API](https://docs.doubleword.ai/inference-api/integrations), including worked use cases in [use-cases](https://github.com/doublewordai/use-cases) for evaluation with Arize, agent migration and RL data curation.
+Guides, examples and runbooks for the [Doubleword inference API](https://docs.doubleword.ai/inference-api/integrations).
 
 <p>
 <a href="https://docs.doubleword.ai/inference-api/integrations/langchain"><img src="assets/integrations/langchain.png" height="36" align="middle" alt="LangChain" title="LangChain" /></a>
