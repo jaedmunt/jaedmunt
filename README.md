@@ -31,7 +31,7 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 
 - Integrations for gateways and agent tools, including [OpenRouter](https://openrouter.ai/provider/doubleword), OpenCode and Hermes
 - Forward-deployed engineering on trillion-token inference workloads
-- Debugging inference in production, including tool-call output and gateway fallbacks
+- Heterogeneous inference and search systems
 - Retrieval and ranking, including building an IVF vector search engine in Rust with hybrid keyword scoring
 - Serving a mix of encoder and coreference models on GPUs with ONNX Runtime and CUDA
 - Training small encoder models for entity and date tagging, distilled from open-weight teacher labels
