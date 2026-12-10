@@ -28,9 +28,7 @@ I work on LLM inference at [Doubleword](https://doubleword.ai), where I build en
 I'm interested in making the R&D loop as tight as possible, using retrieval and heterogeneous compute so agents can search for candidates, build and verify faster. I hope this can dramatically accelerate software development, and extend further to chemistry and biology, particularly alongside technologies like world models and formal verification. I'd like to help make that happen.
 
 <p align="center">
-  <a href="https://fluxsearch.io"><img src="assets/flux-card.png" width="100%" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
-  <br>
-  <a href="https://app.fluxsearch.io/keys">Get an API key</a>
+  <a href="https://fluxsearch.io"><img src="assets/flux-card.png" width="560" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
 </p>
 
 ## What I work on
