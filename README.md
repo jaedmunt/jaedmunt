@@ -14,7 +14,7 @@ Software engineer in London
 <sub>Currently at</sub>&nbsp;
 <a href="https://doubleword.ai"><img src="assets/logos/doubleword.png" height="36" align="middle" alt="Doubleword" /></a>
 <a href="https://fluxsearch.io"><img src="assets/logos/flux.png" height="36" align="middle" alt="Flux Search" /></a>
-&nbsp;·&nbsp;
+&nbsp;&nbsp;&nbsp;
 <sub>Previously</sub>&nbsp;
 <a href="https://www.chiphub.com"><img src="assets/logos/chiphub.png" height="36" align="middle" alt="ChipHub" /></a>
 <a href="https://evvolve.io"><img src="assets/logos/evvolve.png" height="36" align="middle" alt="Evvolve & Partners" /></a>
@@ -26,6 +26,12 @@ Software engineer in London
 I work on LLM inference at [Doubleword](https://doubleword.ai), where I build enterprise integrations and partnerships for its high-throughput inference API, and I run [Flux Search](https://fluxsearch.io), a search engine for AI agents. Before that I built matching and data systems for startups and investors, and was a venture analyst covering MENA. I studied economics on the econometrics track.
 
 I'm interested in making the R&D loop as tight as possible, using retrieval and heterogeneous compute so agents can search for candidates, build and verify faster. I hope this can dramatically accelerate software development, and extend further to chemistry and biology, particularly alongside technologies like world models and formal verification. I'd like to help make that happen.
+
+<p align="center">
+  <a href="https://fluxsearch.io"><img src="assets/flux-card.png" width="100%" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
+  <br>
+  <a href="https://app.fluxsearch.io/keys">Get an API key</a>
+</p>
 
 ## What I work on
 
