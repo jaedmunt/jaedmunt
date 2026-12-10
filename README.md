@@ -68,7 +68,6 @@ Integration guides, examples and runbooks for the [Doubleword inference API](htt
 <a href="https://docs.doubleword.ai/inference-api/integrations/opencode"><img src="assets/integrations/opencode.png" height="36" align="middle" alt="OpenCode" title="OpenCode" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/hermes"><img src="assets/integrations/hermes.png" height="36" align="middle" alt="Hermes Agent" title="Hermes Agent" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/pi"><img src="assets/integrations/pi.png" height="36" align="middle" alt="Pi" title="Pi" /></a>
-<a href="https://docs.doubleword.ai/inference-api/integrations/rig"><img src="assets/integrations/rig.png" height="36" align="middle" alt="Rig" title="Rig" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/factory-droid"><img src="assets/integrations/factory-droid.png" height="36" align="middle" alt="Factory" title="Factory" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/warp"><img src="assets/integrations/warp.png" height="36" align="middle" alt="Warp" title="Warp" /></a>
 <a href="https://docs.doubleword.ai/inference-api/integrations/superqode"><img src="assets/integrations/superqode.png" height="36" align="middle" alt="SuperQode" title="SuperQode" /></a>
@@ -88,7 +87,6 @@ Integration guides, examples and runbooks for the [Doubleword inference API](htt
 ## Open source
 
 <sub>Contributions</sub>&nbsp;
-<a href="https://github.com/NousResearch/hermes-agent"><img src="assets/oss/hermes-agent.png" height="36" align="middle" alt="Hermes Agent" title="Hermes Agent" /></a>
 <a href="https://github.com/experientiallabs/experiential"><img src="assets/oss/experiential.png" height="36" align="middle" alt="Experiential" title="Experiential" /></a>
 <a href="https://github.com/anomalyco/models.dev"><img src="assets/oss/models-dev.png" height="36" align="middle" alt="models.dev" title="models.dev" /></a>
 <a href="https://github.com/Arize-ai/openinference"><img src="assets/oss/openinference.png" height="36" align="middle" alt="OpenInference" title="OpenInference" /></a>
