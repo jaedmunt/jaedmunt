@@ -29,9 +29,12 @@ I'm interested in making the R&D loop as tight as possible, using retrieval and 
 
 ## What I work on
 
-- Retrieval and ranking, including hybrid vector and keyword search
-- GPU inference serving with ONNX Runtime and CUDA
-- Small encoder models, from distillation to tagging
+- Integrations for gateways and agent tools, including [OpenRouter](https://openrouter.ai/provider/doubleword), OpenCode and Hermes
+- Forward-deployed engineering on trillion-token inference workloads
+- Debugging inference in production, including tool-call output and gateway fallbacks
+- Retrieval and ranking, including building an IVF vector search engine in Rust with hybrid keyword scoring
+- Serving a mix of encoder and coreference models on GPUs with ONNX Runtime and CUDA
+- Training small encoder models for entity and date tagging, distilled from open-weight teacher labels
 - Evaluation design with LLM-as-judge and golden datasets
 - Crawling and data pipelines in Rust and Go
 
