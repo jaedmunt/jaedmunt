@@ -31,7 +31,7 @@ Software engineer in London
 
 I work on LLM inference at [Doubleword](https://doubleword.ai), where I build enterprise integrations and partnerships for its high-throughput inference API, and I run [Flux Search](https://fluxsearch.io), a search engine for AI agents. Before that I built matching and data systems for startups and investors, and was a venture analyst covering MENA. I studied economics on the econometrics track.
 
-I'm interested in making the R&D loop as tight as possible, using retrieval and heterogeneous compute so agents can search for candidates, build and verify faster. I hope this can dramatically accelerate software development, and extend further to chemistry and biology, particularly alongside technologies like world models and formal verification. I'd like to help make that happen.
+I'm interested in making the R&D loop as tight as possible, using retrieval and heterogeneous compute so agents can search for candidates, build and verify faster. I hope this can dramatically accelerate software development, and extend further to chemistry and biology, particularly alongside technologies like world models and formal verification. I want to contribute to it materialising.
 
 ## What I work on
 
