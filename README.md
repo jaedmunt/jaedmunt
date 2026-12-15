@@ -22,7 +22,7 @@ Software engineer in London
 <br>
 
 <p align="center">
-  <a href="https://fluxsearch.io"><img src="assets/flux-banner.png" width="560" alt="Flux. Give your agent the web, with citations. Search, Lineage and Fetch behind one API key." /></a>
+  <a href="https://fluxsearch.io"><img src="assets/flux-banner.png" width="560" alt="Flux. Grounded web data for autoresearch agents. Search, Lineage and Fetch behind one API key." /></a>
 </p>
 
 </div>
